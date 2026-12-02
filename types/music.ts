@@ -1,0 +1,1 @@
+export interface SongNote{pitch:string;start:number;duration:number;}

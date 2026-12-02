@@ -1,0 +1,1 @@
+export default function Highway(){return <div>Highway</div>}
